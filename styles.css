@@ -1,0 +1,92 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND IMAGE */
+body.her-theme {
+    background-image: url("images/Back.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* HEADER */
+header h1 {
+    font-size: 2.4rem;
+    text-shadow: 0 0 10px black;
+}
+header p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px black;
+}
+
+/* MAIN SECTION */
+.her-section {
+    background: rgba(255, 255, 255, 0.10);
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    width: 90%;
+    margin: auto;
+}
+
+/* HER PICTURES */
+.her-pics img {
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin: 10px;
+    border: 3px solid rgba(255,255,255,0.4);
+}
+
+/* VIDEO + AUDIO */
+video, audio {
+    margin-top: 20px;
+    width: 90%;
+    max-width: 350px;
+    border-radius: 10px;
+}
+
+/* FRIEND BUTTONS */
+.friends-section {
+    margin-top: 40px;
+}
+.friends-section h2 {
+    margin-bottom: 15px;
+    text-shadow: 0 0 5px black;
+}
+.friends img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 10px;
+    border: 3px solid white;
+    transition: 0.3s;
+    object-fit: cover;
+}
+.friends img:hover {
+    transform: scale(1.2);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    .her-pics img {
+        width: 45%;
+        height: auto;
+    }
+    video {
+        width: 100%;
+    }
+}
